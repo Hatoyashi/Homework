@@ -1,6 +1,6 @@
 import math
 
-with open("cofe") as f:
+with open("cofe.txt") as f:
     for line in f:
         line = line.strip()
 
